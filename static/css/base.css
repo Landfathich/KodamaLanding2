@@ -50,6 +50,28 @@ section[id] {
     box-sizing: border-box;
 }
 
+.site-icon {
+    display: inline-block;
+    object-fit: contain;
+    flex-shrink: 0;
+    vertical-align: middle;
+}
+
+.site-icon--sm {
+    width: 32px;
+    height: 32px;
+}
+
+.site-icon--md {
+    width: 48px;
+    height: 48px;
+}
+
+.site-icon--lg {
+    width: 64px;
+    height: 64px;
+}
+
 @media (min-width: 769px) {
     .header-items {
         display: flex;

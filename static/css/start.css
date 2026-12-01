@@ -290,13 +290,6 @@
     font-weight: 500;
 }
 
-.hero-form-bonus img {
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
-    flex-shrink: 0;
-}
-
 .hero-form-decoration {
     position: absolute;
     bottom: 0;
@@ -351,13 +344,6 @@
 
 .checkbox-label input[type="checkbox"]:hover {
     border-color: rgb(164, 255, 222);
-}
-
-.advantage-icon {
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
-    flex-shrink: 0;
 }
 
 /* Адаптивность */
