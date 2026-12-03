@@ -10,22 +10,28 @@
             <p class="dp-subtitle">От знакомства до собственных проектов</p>
 
             <div class="dp-steps">
+                {% set icons = ['one', 'two', 'three', 'four'] %}
                 {% for step in path %}
-                <div class="dp-step" style="--accent: {{ step.accent }};">
-                    <div class="dp-step-number">{{ loop.index }}</div>
-                    <div class="dp-step-content">
-                        <h3>{{ step.title }}</h3>
-                        <p>{{ step.text }}</p>
+                    <div class="dp-step" style="--accent: {{ step.accent }};">
+                        <img class="site-icon site-icon--lg"
+                             src="{{ url_for('static', path='/images/icons/' ~ icons[loop.index0] ~ '.webp') }}"
+                             alt="">
+                        <div class="dp-step-content">
+                            <h3>{{ step.title }}</h3>
+                            <p>{{ step.text }}</p>
+                        </div>
                     </div>
-                </div>
                 {% endfor %}
             </div>
         </div>
 
         <div class="dp-right">
-            <img src="{{ url_for('static', path='/images/hero.webp') }}" alt="Ребёнок учится программировать" loading="lazy">
+            <img src="{{ url_for('static', path='/images/hero.webp') }}" alt="Ребёнок учится программировать"
+                 loading="lazy">
             <div class="dp-image-badge">
-                <span>⭐</span>
+                <img class="site-icon site-icon--md"
+                     src="{{ url_for('static', path='/images/icons/star.webp') }}"
+                     alt="">
                 <span>Реальный прогресс с первого урока</span>
             </div>
         </div>

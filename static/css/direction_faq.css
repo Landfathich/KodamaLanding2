@@ -4,10 +4,9 @@
     box-sizing: border-box;
     position: relative;
     overflow: hidden;
-    background:
-        radial-gradient(circle at 15% 20%, rgba(231, 105, 228, 0.06) 0%, transparent 40%),
-        radial-gradient(circle at 85% 80%, rgba(164, 255, 222, 0.08) 0%, transparent 40%),
-        #ffffff;
+    background: radial-gradient(circle at 15% 20%, rgba(231, 105, 228, 0.06) 0%, transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(164, 255, 222, 0.08) 0%, transparent 40%),
+    #ffffff;
 }
 
 .dfaq-decor {
@@ -95,9 +94,8 @@
 }
 
 .dfaq-item {
-    background:
-        radial-gradient(circle at 90% 10%, rgba(164, 255, 222, 0.06) 0%, transparent 40%),
-        #fafafa;
+    background: radial-gradient(circle at 90% 10%, rgba(164, 255, 222, 0.06) 0%, transparent 40%),
+    #fafafa;
     border: 1px solid #f0f0f0;
     border-radius: 14px;
     overflow: hidden;
@@ -113,9 +111,8 @@
 .dfaq-item.active {
     border-color: #E769E4;
     box-shadow: 0 6px 20px rgba(231, 105, 228, 0.15);
-    background:
-        radial-gradient(circle at 90% 10%, rgba(164, 255, 222, 0.1) 0%, transparent 40%),
-        #ffffff;
+    background: radial-gradient(circle at 90% 10%, rgba(164, 255, 222, 0.1) 0%, transparent 40%),
+    #ffffff;
 }
 
 .dfaq-question {
@@ -127,25 +124,6 @@
     font-weight: 600;
     color: #1a1a1a;
     user-select: none;
-}
-
-.dfaq-icon {
-    width: 28px;
-    height: 28px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(135deg, #E769E4, #400D69);
-    color: #fff;
-    border-radius: 50%;
-    font-size: 14px;
-    font-weight: 700;
-    flex-shrink: 0;
-    transition: 0.3s;
-}
-
-.dfaq-item.active .dfaq-icon {
-    transform: rotate(360deg);
 }
 
 .dfaq-question > span:nth-child(2) {
@@ -232,12 +210,6 @@
         padding: 15px 18px;
         font-size: 14px;
         gap: 12px;
-    }
-
-    .dfaq-icon {
-        width: 24px;
-        height: 24px;
-        font-size: 12px;
     }
 
     .dfaq-answer {

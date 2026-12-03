@@ -10,20 +10,25 @@
 
         <div class="dfaq-list">
             {% for q in faq %}
-            <div class="dfaq-item" onclick="toggleFaq(this)">
-                <div class="dfaq-question">
-                    <span class="dfaq-icon">?</span>
-                    <span>{{ q.question }}</span>
-                    <span class="dfaq-toggle">+</span>
+                <div class="dfaq-item" onclick="toggleFaq(this)">
+                    <div class="dfaq-question">
+                        <img class="site-icon site-icon--md"
+                             src="{{ url_for('static', path='/images/icons/question.webp') }}"
+                             alt="">
+                        <span>{{ q.question }}</span>
+                        <span class="dfaq-toggle">+</span>
+                    </div>
+                    <div class="dfaq-answer">{{ q.answer }}</div>
                 </div>
-                <div class="dfaq-answer">{{ q.answer }}</div>
-            </div>
             {% endfor %}
         </div>
 
         <div class="dfaq-note">
-            <span>💬</span>
-            <p>Не нашли ответ? <a href="tel:+79852603374">Позвоните нам</a> или запишитесь на бесплатный урок — всё расскажем.</p>
+            <img class="site-icon site-icon--lg"
+                 src="{{ url_for('static', path='/images/icons/message.webp') }}"
+                 alt="">
+            <p>Не нашли ответ? <a href="tel:+79852603374">Позвоните нам</a> или запишитесь на бесплатный урок — всё
+                расскажем.</p>
         </div>
     </div>
 </section>
